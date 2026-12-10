@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIF Compass | Compare India's Specialised Investment Funds</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="#/home">🧭 SIF Compass</a>
+  <nav id="nav"></nav>
+</header>
+<div id="controls">
+  <label>From <input type="date" id="from"></label>
+  <label>To <input type="date" id="to"></label>
+  <span id="presets"></span>
+  <label>Category <select id="cat"></select></label>
+  <label>Benchmark <select id="bench">
+    <option value="auto">Auto (by category)</option>
+    <option value="nifty500">Nifty 500</option>
+    <option value="nifty50">Nifty 50</option>
+    <option value="hybrid">Hybrid 50:50</option>
+    <option value="debt">Debt</option>
+  </select></label>
+  <label>Risk-free % <input type="number" id="rf" value="6" step="0.25"></label>
+  <label><input type="checkbox" id="late"> Include funds launched mid-period</label>
+</div>
+<main id="app"><div class="card">Loading…</div></main>
+<footer>NAVs: AMFI. Benchmarks are proxies unless stated. Past performance does not guarantee future returns. This is not investment advice.</footer>
+<script src="assets/calc.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
